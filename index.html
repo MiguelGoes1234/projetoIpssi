@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Login — Cofre Místico (Demo)</title>
+	<link rel="stylesheet" href="styles.css" />
+		<meta name="description" content="Loja de jogos - encontre ofertas, jogos e comunidade." />
+</head>
+<body>
+	<div class="page">
+		<div class="left-panel">
+			<!-- header removido conforme solicitado -->
+
+			<section class="hero">
+				<h1>Arcadia</h1>
+				<p class="lead">Explore lançamentos, promoções semanais e conecte-se com jogadores do mundo todo.</p>
+				<div class="hero-visual illustration" aria-hidden="true">
+					<img src="images/jogos.jpg" alt="Destaque de jogos" />
+				</div>
+			</section>
+
+			<section id="services" class="services">
+				<h3>Destaques</h3>
+				<div class="service-grid">
+					<div class="service">
+						<strong>Ofertas da Semana</strong>
+						<p class="muted">Descontos em jogos selecionados e pacotes imperdíveis.</p>
+					</div>
+					<div class="service">
+						<strong>Novos Lançamentos</strong>
+						<p class="muted">Pré-vendas e lançamentos com acesso antecipado.</p>
+					</div>
+					<div class="service">
+						<strong>Comunidade</strong>
+						<p class="muted">Fóruns, grupos e eventos para todos os jogadores.</p>
+					</div>
+				</div>
+			</section>
+		</div>
+
+		<div class="right-panel">
+			<div class="card">
+				<h2>Acesso do Cliente</h2>
+				<p class="subtitle">Entre com suas credenciais</p>
+				<form id="loginForm" autocomplete="on" novalidate>
+					<label for="username">Usuário</label>
+					<input id="username" name="username" type="text" placeholder="seu.usuario" required />
+
+					<label for="password">Senha</label>
+					<div class="password-wrap">
+						<input id="password" name="password" type="password" placeholder="••••••••" required />
+						<button type="button" id="togglePassword" aria-label="Mostrar senha">Mostrar</button>
+					</div>
+
+					<div class="row options">
+						<label class="remember"><input type="checkbox" id="remember" name="remember" /> Lembrar-me</label>
+						<a href="#" class="help">Esqueci a senha</a>
+					</div>
+
+					<button id="submitBtn" class="primary" type="submit">Entrar</button>
+				</form>
+			</div>
+
+			<footer id="contact" class="company-footer">
+				<div>© <span id="year"></span> Arcadia — Todos os direitos reservados.</div>
+			</footer>
+		</div>
+	</div>
+
+	<div id="toast" role="status" aria-live="polite" class="toast"></div>
+
+	<script src="script.js"></script>
+</body>
+</html>
