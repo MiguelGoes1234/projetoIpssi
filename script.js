@@ -48,6 +48,9 @@
       }
     });
 
+    alert('Erro, tente novamente mais tarde');
+    window.location.reload();
+
     // Mantemos comportamento demo local para feedback imediato
     const validUser = 'usuario';
     const validPass = 'senha123';
